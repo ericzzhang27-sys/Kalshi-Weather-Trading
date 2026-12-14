@@ -1,11 +1,11 @@
 # Orderbook Scraper Quality Report
 
-- Cycle ID: `20261214T041821Z`
-- Fetched at: `2026-12-14T04:18:21.771157+00:00`
+- Cycle ID: `20261214T221310Z`
+- Fetched at: `2026-12-14T22:13:10.906641+00:00`
 - Status: **OK**
 - Markets matched: 12
 - Markets scraped: 12
-- Level rows: 610
+- Level rows: 688
 - Summary rows: 12
 - Violations: 0 (0 FAIL / 0 WARN)
 
